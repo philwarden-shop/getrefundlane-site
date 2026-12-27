@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RefundLane</title>
+<meta name="claude:search" content="Landing page for RefundLane, a flat-fee service that helps small US importers and small customs brokerages get stuck IEEPA tariff refunds paid. Shows the four setup steps between a tariff refund and the bank, with pricing for importers and brokers. A one-page business website with a deep blue header band and white panels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1a33,#e9edf6);--soft:light-dark(#4a5670,#a9b4cc);--band:#0b1f4b;--panel:light-dark(#f3f5fa,#0f1d40);--line:light-dark(#d9deea,#22325c);--hot:#e0115f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-family:"Red Hat Display",sans-serif;font-size:22px}
+.logo b{color:var(--hot)}
+nav a{color:#fff;text-decoration:none;font-weight:600;border:1px solid #ffffff55;border-radius:8px;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(34px,4.6vw,52px)}
+.hero p{font-size:17px;color:#d4dbec;max-width:60ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;min-height:44px}
+.cta a.ghost{background:transparent;border:1px solid #ffffff66}
+.track{background:#fff;color:#0e1a33;border-radius:14px;padding:clamp(16px,2.5vw,28px)}
+.track h3{font-size:18px;margin-bottom:14px}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid #e3e7f1}
+.dot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:#e9edf6;color:#0b1f4b}
+.step.stuck .dot{background:var(--hot);color:#fff}
+.step b{display:block}
+.step span{color:#4a5670;font-size:15px}
+.flag{display:inline-block;margin-top:6px;background:#fde6ee;color:#a10c45;font-weight:600;font-size:14px;padding:3px 8px;border-radius:6px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band">
+<div class="wrap">
+<nav><div class="logo">Refund<b>Lane</b></div><a href="mailto:hello@getrefundlane.com">hello@getrefundlane.com</a></nav>
+<div class="hero">
+<div>
+<h1>Your tariff refund is approved in law. It still has to reach your bank.</h1>
+<p>CBP owes the 2025 IEEPA tariffs back to importers of record, but it only pays importers who have an ACE portal account and a refund bank account on file. RefundLane gets small importers and small brokerages through those steps for a flat fee. The refund goes straight to you. We never touch it.</p>
+<div class="cta"><a href="#importers">I'm an importer</a><a class="ghost" href="#brokers">I'm a customs broker</a></div>
+</div>
+<div class="track" aria-label="The four steps between a tariff refund and your bank">
+<h3>Where small importers get stuck</h3>
+<div class="step stuck"><div class="dot">1</div><div><b>Open an ACE portal account</b><span>The importer applies to CBP for its own account.</span><div class="flag">Many small importers stop here</div></div></div>
+<div class="step stuck"><div class="dot">2</div><div><b>Enroll a refund bank account</b><span>Paying duties by ACH does not enroll you for refunds.</span><div class="flag">About 20,000 refunds were held here in September</div></div></div>
+<div class="step"><div class="dot">3</div><div><b>Refund claim filed</b><span>By you, or by the licensed broker who filed your entries.</span></div></div>
+<div class="step"><div class="dot">4</div><div><b>CBP pays your bank</b><span>CBP says valid refunds generally issue 60 to 90 days after acceptance.</span></div></div>
+</div>
+</div>
+</div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fact{border-top:3px solid var(--ink);padding-top:12px}
+.fact strong{font-family:"Red Hat Display",sans-serif;font-size:clamp(30px,3.6vw,44px);display:block;line-height:1.05}
+.fact p{margin:6px 0 0;color:var(--soft)}
+.src{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+<div class="facts">
+<div class="fact"><strong>About $1.3B</strong><p>in IEEPA refunds CBP had not sent as of Sept 11, 2026, because no refund bank account was on file.</p></div>
+<div class="fact"><strong>20,184</strong><p>refunds held for that reason alone.</p></div>
+<div class="fact"><strong>Dec 18, 2026</strong><p>court order opening refunds on older entries to importers who never sued. CBP has 60 days to build it, then up to 30 more to report it's ready.</p></div>
+</div>
+<p class="src">Sources: CBP figures as reported by GHY International; Freestyle World v. United States, Slip Op. 26-156.</p>
+</div></section>
+
+<style>
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.offer{background:var(--panel);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.offer h2{font-size:clamp(26px,3vw,34px)}
+.price{font-family:"Red Hat Display",sans-serif;font-size:40px;margin:12px 0 4px;color:var(--hot)}
+.price small{font-size:17px;color:var(--soft)}
+.offer ul{padding-left:20px;margin:14px 0}
+.offer li{margin:6px 0}
+.offer a.btn{display:inline-flex;align-items:center;min-height:44px;background:var(--band);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px}
+.mail{font-size:15px;color:var(--soft);margin-top:8px}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap offers">
+<div class="offer" id="importers">
+<h2>For importers</h2>
+<div class="price">$495 <small>flat, one time</small></div>
+<ul>
+<li>A short screen-share where you set up your own ACE account and refund enrollment. We never ask for your password.</li>
+<li>We find out who can file your refund claim: you, or the broker who filed your entries, and help you reach them.</li>
+<li>We track your refund until it lands in your bank.</li>
+</ul>
+<a class="btn" href="mailto:hello@getrefundlane.com?subject=Importer%20refund%20setup">Get the checklist</a>
+<p class="mail">Or email hello@getrefundlane.com</p>
+</div>
+<div class="offer" id="brokers">
+<h2>For small customs brokerages</h2>
+<div class="price">$750 <small>per month, flat</small></div>
+<ul>
+<li>We chase your importers through ACE setup and refund enrollment so your team doesn't have to.</li>
+<li>A single status list of every client's refund, including the ones CBP rejected for missing bank details.</li>
+<li>You keep every customs decision and every filing. No percentages, cancel anytime.</li>
+</ul>
+<a class="btn" href="mailto:hello@getrefundlane.com?subject=Broker%20pilot">Ask about the January pilot</a>
+<p class="mail">Or email hello@getrefundlane.com</p>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--band);color:#d4dbec;font-size:14px}
+footer p{max-width:80ch;margin:0 0 10px}
+</style>
+<footer class="band"><div class="wrap">
+<p><b style="color:#fff">RefundLane is not a licensed customs broker and does not give customs or legal advice.</b> We don't decide which entries qualify, don't file refund claims, and never receive or hold refund money. Claims are filed by the importer or its licensed customs broker. Refunds and timing are decided by U.S. Customs and Border Protection and aren't guaranteed.</p>
+<p>RefundLane is not affiliated with U.S. Customs and Border Protection.</p>
+<p>RefundLane, 7659 Mall Road #1063, Florence, KY 41042 &middot; hello@getrefundlane.com</p>
+</div></footer>
+
+</body>
+</html>
